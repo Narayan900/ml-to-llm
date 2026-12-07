@@ -55,3 +55,13 @@ A personal, hands-on journey through the basics of machine learning, deep learni
    ```
 
 > **Note:** Datasets (`datasets/`, `dataset/`, `data/`, `*.bin`) and model checkpoints (`*.pt`, `*.pth`) are excluded via `.gitignore`.
+> ---
+
+## Author
+
+**Narayan Raj Pokhrel**
+MSc student in Computer Engineering
+
+## License
+
+Released under the [MIT License](LICENSE).
